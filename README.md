@@ -113,4 +113,4 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=2" />
 
-**Contact:** [mahmoud.bayoumi.ai@gmail.com](mailto:mahmoud.bayoumi.ai@gmail.com)
+**Contact:** [mahmoud.bayoumi.ai@gmail.com](mailto:mahmoud.bayoumi.ai@gmail.com) | Portfolio: [mahmoud-ai.is-a.dev](https://mahmoud-ai.is-a.dev) | LinkedIn: [linkedin.com/in/mahmoudbayoumi-ai](https://www.linkedin.com/in/mahmoudbayoumi-ai/)
