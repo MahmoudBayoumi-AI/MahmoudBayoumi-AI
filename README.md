@@ -27,7 +27,7 @@
 
 ### 👨‍💻 About Me
 
-- 🎓 **Education:** B.Sc. in **Aviation Information Systems** — Zagazig National University *(GPA: 3.70 / 4.0)*.
+- 🎓 **Education:** B.Sc. in **Aviation Information Systems**, Zagazig National University, graduated July 2026 *(GPA: 3.70 / 4.0)*.
 - ✈️ **Domain & Industry Experience:** Bridged Data Science & Business Intelligence with real-world aviation and aerospace operations at **Dream Liner Aviation Services**, **NANSC**, and the **Egyptian Space Agency (EgSA)**.
 - 🤖 **What I Build:** Scalable ETL & web-scraping workflows, SQL data warehouses, predictive ML/DL architectures (`CNNs`, `LSTMs`, `YOLO`, `ResNet`), and production AI apps deployed on **Streamlit** & **Hugging Face**.
 - 📜 **Certified By:** Google *(Advanced Data Analytics)*, Microsoft & Sprints *(AI & ML)*, NVIDIA DLI *(Deep Learning)*, ITI, NTI, and DEPI.
@@ -39,7 +39,7 @@
 
 <div align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,mysql,tensorflow,pytorch,sklearn,fastapi,docker,git,github,html,css,js&perline=12" alt="Tech Stack Icons" />
+    <img src="https://skillicons.dev/icons?i=python,mysql,tensorflow,sklearn,fastapi,docker,git,github,html,css,js&perline=12" alt="Tech Stack Icons" />
   </a>
 </div>
 
@@ -48,7 +48,7 @@
 | Category | Core Tools & Technologies |
 | :--- | :--- |
 | **Data Science & ML** | `Pandas` • `NumPy` • `Scikit-learn` • `XGBoost` • `CatBoost` • `Statsmodels` • `ARIMA / Prophet` |
-| **Deep Learning & CV** | `TensorFlow / Keras` • `PyTorch` • `OpenCV` • `YOLO` • `ResNet` • `CNNs & LSTMs` |
+| **Deep Learning & CV** | `TensorFlow / Keras` • `OpenCV` • `YOLO` • `ResNet` • `CNNs & LSTMs` |
 | **BI & Visualization** | `Power BI (DAX, Power Query)` • `Plotly` • `Seaborn` • `Matplotlib` • `Excel` |
 | **Databases & ETL** | `SQL Server` • `MySQL` • `Database Modeling` • `Selenium` • `BeautifulSoup` |
 | **MLOps & Deployment** | `Streamlit` • `Hugging Face` • `FastAPI` • `MLflow` • `Docker` • `n8n` |
@@ -81,7 +81,7 @@
       <td>Designed a relational SQL Server warehouse, automated Python ETL pipelines, and built an interactive Power BI suite uncovering airline & airport delay drivers.</td>
       <td><code>SQL Server</code> <code>Python</code> <code>Pandas</code> <code>Power BI</code></td>
       <td align="center">
-        <a href="https://github.com/MahmoudBayoumi-AI"><b>Explore Repo</b></a>
+        <a href="https://github.com/MahmoudBayoumi-AI/Flight-Analysis-and-Delay-Prediction"><b>Explore Repo</b></a>
       </td>
     </tr>
     <tr>
@@ -89,7 +89,7 @@
       <td>Engineered a forecasting system on <b>8,524 retail records</b> (18 features) comparing 5 regressors & time-series models with MLflow experiment tracking.</td>
       <td><code>XGBoost</code> <code>CatBoost</code> <code>Prophet</code> <code>Streamlit</code> <code>MLflow</code></td>
       <td align="center">
-        <a href="https://github.com/MahmoudBayoumi-AI"><b>Explore Repo</b></a>
+        <a href="https://github.com/MahmoudBayoumi-AI/Sales-Forecasting-and-Optimization"><b>Explore Repo</b></a>
       </td>
     </tr>
     <tr>
