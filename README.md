@@ -16,10 +16,9 @@
     <a href="https://huggingface.co/Mahmoud-Bayoumi0" target="_blank">
       <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
     </a>
-    <a href="https://github.com/MahmoudBayoumi-AI" target="_blank">
+    <a href="https://mahmoud-ai.is-a.dev" target="_blank">
       <img src="https://img.shields.io/badge/Portfolio_%26_Repos-181717?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio" />
     </a>
-    <img src="https://komarev.com/ghpvc/?username=MahmoudBayoumi-AI&label=Profile%20Views&color=38BDF8&style=for-the-badge" alt="Profile Views" />
   </p>
 </div>
 
@@ -30,8 +29,9 @@
 - **Education:** B.Sc. in **Aviation Information Systems**, Zagazig National University, graduated July 2026 *(GPA: 3.70 / 4.0)*.
 - **Domain & Industry Experience:** Bridged Data Science & Business Intelligence with real-world aviation and aerospace operations at **Dream Liner Aviation Services**, **NANSC**, and the **Egyptian Space Agency (EgSA)**.
 - **What I Build:** Scalable ETL & web-scraping workflows, SQL data warehouses, predictive ML/DL architectures (`CNNs`, `LSTMs`, `YOLO`, `ResNet`), and production AI apps deployed on **Streamlit** & **Hugging Face**.
-- **Certified By:** Google *(Advanced Data Analytics)*, Microsoft & Sprints *(AI & ML)*, NVIDIA DLI *(Deep Learning)*, ITI, NTI, and DEPI.
-- **Open To:** **Data Scientist**, **Machine Learning Engineer**, and **AI/BI Specialist** roles focused on operational efficiency and predictive analytics.
+- **Certified in:** Google *(Advanced Data Analytics, Coursera)*, NVIDIA DLI *(Deep Learning)*, AI Diploma *(Instant Software Solutions, 170 hours)*.
+- **Also completed:** ITI AI Summer Internship, NTI AI Ambassadors, DEPI data science program.
+- **Open To:** junior data scientist, data analyst and BI roles.
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=2" />
 
@@ -69,11 +69,19 @@
   <tbody>
     <tr>
       <td><b>Heart Disease Prediction System</b></td>
-      <td>Evaluated 7 ML algorithms achieving <b>90.16% accuracy</b> (Naive Bayes), deployed as a real-time clinical risk screening web app.</td>
+      <td>Evaluated 7 ML algorithms achieving <b>90.16% before tuning, 88.52% on the model that ships</b> (Naive Bayes), deployed as a real-time clinical risk screening web app.</td>
       <td><code>Python</code> <code>Scikit-learn</code> <code>XGBoost</code> <code>Streamlit</code> <code>MLflow</code></td>
       <td align="center">
         <a href="https://heart-disease-prediction-app14.streamlit.app/"><b>Live App</b></a><br/>
         <a href="https://github.com/MahmoudBayoumi-AI/heart-disease-prediction-app"><b>Code</b></a>
+      </td>
+    </tr>
+    <tr>
+      <td><b>COVID-19 Mortality Predictor</b></td>
+      <td>Streamlit app that scores a COVID-19 patient's mortality risk from <b>20 clinical inputs</b> and shows the result as a bedside monitor.</td>
+      <td><code>Python</code> <code>scikit-learn</code> <code>Streamlit</code></td>
+      <td align="center">
+        <a href="https://github.com/MahmoudBayoumi-AI/COVID-19-Mortality-Predictor"><b>Code</b></a>
       </td>
     </tr>
     <tr>
@@ -105,15 +113,4 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=2" />
 
-### GitHub Analytics & Trophies
-
-<div align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=MahmoudBayoumi-AI&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&column=6" alt="GitHub Trophies" />
-  </a>
-  <br/><br/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=MahmoudBayoumi-AI&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8" alt="GitHub Stats" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MahmoudBayoumi-AI&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8" alt="Top Languages" />
-  <br/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=MahmoudBayoumi-AI&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" alt="GitHub Streak" />
-</div>
+**Contact:** [mahmoud.bayoumi.ai@gmail.com](mailto:mahmoud.bayoumi.ai@gmail.com)
