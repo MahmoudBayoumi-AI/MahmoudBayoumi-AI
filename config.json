@@ -1,0 +1,59 @@
+{
+  "name": "Mahmoud Bayoumi",
+  "nameSquares": "MAHMOUD BAYOUMI",
+  "handle": "MahmoudBayoumi-AI",
+  "tagline": "data scientist, cairo",
+  "tagline2": "python, sql, power bi \u00b7 aviation data",
+  "about": [
+    "data scientist in Cairo. aviation information systems first, then machine learning.",
+    "BSc Aviation Information Systems, Zagazig National University, 3.70 / 4.00, 2026.",
+    "graduation project: the delay models inside Travora.",
+    "SQL Server warehouse and a Power BI report on US domestic flight delays.",
+    "AI trainee at Instant Software Solutions: dashboards, scrapers, ETL.",
+    "open to junior data scientist, analyst and BI roles."
+  ],
+  "stack": [
+    { "group": "data", "items": ["Python", "pandas", "SQL Server", "T-SQL", "Selenium"] },
+    { "group": "models", "items": ["scikit-learn", "XGBoost", "CatBoost", "TensorFlow", "YOLO"] },
+    { "group": "ship", "items": ["Streamlit", "Power BI", "DAX", "MLflow", "Plotly"] }
+  ],
+  "projects": [
+    {
+      "name": "Heart disease prediction app",
+      "line": "Seven classifiers compared on the UCI heart disease data. Naive Bayes ships at 88.5% accuracy, served as a Streamlit form.",
+      "meta": "Python \u00b7 scikit-learn \u00b7 Streamlit",
+      "url": "https://github.com/MahmoudBayoumi-AI/heart-disease-prediction-app"
+    },
+    {
+      "name": "Flight delays, warehouse to dashboard",
+      "line": "US domestic on-time data cleaned in Python, modelled into a SQL Server warehouse, reported in Power BI.",
+      "meta": "SQL Server \u00b7 Python \u00b7 Power BI",
+      "url": "https://github.com/MahmoudBayoumi-AI/Flight-Analysis-and-Delay-Prediction"
+    },
+    {
+      "name": "Sales forecasting, 8,524 rows",
+      "line": "Five regressors compared on 8,524 retail records with every run logged in MLflow. The CatBoost model is the one served.",
+      "meta": "Python \u00b7 CatBoost \u00b7 MLflow",
+      "url": "https://github.com/MahmoudBayoumi-AI/Sales-Forecasting-and-Optimization"
+    },
+    {
+      "name": "MyAirTrade scraper",
+      "line": "Walks aircraft and engine listings and writes a two-sheet Excel workbook, so fleet research stops being manual.",
+      "meta": "Python \u00b7 Selenium \u00b7 Streamlit",
+      "url": "https://github.com/MahmoudBayoumi-AI/MyAirTrade_Web_Scraper_App"
+    },
+    {
+      "name": "Travora",
+      "line": "Graduation project, six-person team: home baggage pickup, live tracking and doorstep delivery, plus the dual arrival and departure delay models behind it.",
+      "meta": "2026 \u00b7 Travora-Flight org \u00b7 my part: the delay models",
+      "url": "https://github.com/Travora-Flight"
+    }
+  ],
+  "links": [
+    { "label": "mahmoud-ai.is-a.dev", "url": "https://mahmoud-ai.is-a.dev" },
+    { "label": "github", "url": "https://github.com/MahmoudBayoumi-AI" },
+    { "label": "linkedin", "url": "https://www.linkedin.com/in/mahmoudbayoumi-ai/" },
+    { "label": "email", "url": "mailto:mahmoud.bayoumi.ai@gmail.com" }
+  ],
+  "footer": { "command": "$ git push origin main", "done": "Everything up-to-date" }
+}
