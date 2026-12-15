@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="242" viewBox="0 0 880 242" role="img" aria-label="languages">
+<style>
+  @keyframes build { 0%{opacity:0;transform:scale(.15)} 5%{opacity:1;transform:scale(1)} 88%{opacity:1;transform:scale(1)} 100%{opacity:0;transform:scale(.15)} }
+  @keyframes type { 0%{opacity:0;transform:translateX(-5px)} 7%{opacity:1;transform:translateX(0)} 88%{opacity:1;transform:translateX(0)} 100%{opacity:0;transform:translateX(-5px)} }
+  @keyframes grow { 0%{transform:scaleY(0)} 8%{transform:scaleY(1)} 88%{transform:scaleY(1)} 100%{transform:scaleY(0)} }
+  @keyframes draw { 0%{stroke-dashoffset:var(--len)} 10%{stroke-dashoffset:0} 88%{stroke-dashoffset:0} 100%{stroke-dashoffset:var(--len)} }
+  @keyframes noise { 0%{opacity:.45} 26%{opacity:.45} 34%{opacity:0} 100%{opacity:0} }
+  @keyframes wash { 0%{opacity:.06} 10%{opacity:.10} 88%{opacity:.10} 100%{opacity:.06} }
+  text, rect { transform-box: fill-box; transform-origin: center; }
+  
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<rect x="0" y="0" width="880" height="242" fill="#ffffff"/>
+<rect x="0.5" y="5.5" width="879" height="231" rx="12" fill="#f6f8fa" stroke="#d8dee4"/>
+<rect x="40.0" y="46.0" width="11.0" height="11.0" rx="1.5" fill="#1a7f37" fill-opacity="0.95" style="animation:build 12s linear 0.10s infinite both"/>
+<rect x="54.0" y="46.0" width="11.0" height="11.0" rx="1.5" fill="#1a7f37" fill-opacity="0.95" style="animation:build 12s linear 0.11s infinite both"/>
+<rect x="68.0" y="46.0" width="11.0" height="11.0" rx="1.5" fill="#1a7f37" fill-opacity="0.95" style="animation:build 12s linear 0.11s infinite both"/>
+<rect x="82.0" y="46.0" width="11.0" height="11.0" rx="1.5" fill="#1a7f37" fill-opacity="0.95" style="animation:build 12s linear 0.12s infinite both"/>
+<rect x="96.0" y="46.0" width="11.0" height="11.0" rx="1.5" fill="#1a7f37" fill-opacity="0.95" style="animation:build 12s linear 0.12s infinite both"/>
+<rect x="110.0" y="46.0" width="11.0" height="11.0" rx="1.5" fill="#1a7f37" fill-opacity="0.95" style="animation:build 12s linear 0.13s infinite both"/>
+<rect x="124.0" y="46.0" width="11.0" height="11.0" rx="1.5" fill="#1a7f37" fill-opacity="0.95" style="animation:build 12s linear 0.14s infinite both"/>
+<rect x="138.0" y="46.0" width="11.0" height="11.0" rx="1.5" fill="#1a7f37" fill-opacity="0.95" style="animation:build 12s linear 0.14s infinite both"/>
+<rect x="152.0" y="46.0" width="11.0" height="11.0" rx="1.5" fill="#1a7f37" fill-opacity="0.95" style="animation:build 12s linear 0.15s infinite both"/>
+<rect x="166.0" y="46.0" width="11.0" height="11.0" rx="1.5" fill="#1a7f37" fill-opacity="0.95" style="animation:build 12s linear 0.15s infinite both"/>
+<rect x="40.0" y="60.0" width="11.0" height="11.0" rx="1.5" fill="#1a7f37" fill-opacity="0.95" style="animation:build 12s linear 0.16s infinite both"/>
+<rect x="54.0" y="60.0" width="11.0" height="11.0" rx="1.5" fill="#1a7f37" fill-opacity="0.95" style="animation:build 12s linear 0.17s infinite both"/>
+<rect x="68.0" y="60.0" width="11.0" height="11.0" rx="1.5" fill="#1a7f37" fill-opacity="0.95" style="animation:build 12s linear 0.17s infinite both"/>
+<rect x="82.0" y="60.0" width="11.0" height="11.0" rx="1.5" fill="#1a7f37" fill-opacity="0.95" style="animation:build 12s linear 0.18s infinite both"/>
+<rect x="96.0" y="60.0" width="11.0" height="11.0" rx="1.5" fill="#1a7f37" fill-opacity="0.95" style="animation:build 12s linear 0.18s infinite both"/>
+<rect x="110.0" y="60.0" width="11.0" height="11.0" rx="1.5" fill="#1a7f37" fill-opacity="0.95" style="animation:build 12s linear 0.19s infinite both"/>
+<rect x="124.0" y="60.0" width="11.0" height="11.0" rx="1.5" fill="#1a7f37" fill-opacity="0.95" style="animation:build 12s linear 0.20s infinite both"/>
+<rect x="138.0" y="60.0" width="11.0" height="11.0" rx="1.5" fill="#1a7f37" fill-opacity="0.95" style="animation:build 12s linear 0.20s infinite both"/>
+<rect x="152.0" y="60.0" width="11.0" height="11.0" rx="1.5" fill="#1a7f37" fill-opacity="0.95" style="animation:build 12s linear 0.21s infinite both"/>
+<rect x="166.0" y="60.0" width="11.0" height="11.0" rx="1.5" fill="#1a7f37" fill-opacity="0.95" style="animation:build 12s linear 0.21s infinite both"/>
+<rect x="40.0" y="74.0" width="11.0" height="11.0" rx="1.5" fill="#1a7f37" fill-opacity="0.95" style="animation:build 12s linear 0.22s infinite both"/>
+<rect x="54.0" y="74.0" width="11.0" height="11.0" rx="1.5" fill="#1a7f37" fill-opacity="0.95" style="animation:build 12s linear 0.23s infinite both"/>
+<rect x="68.0" y="74.0" width="11.0" height="11.0" rx="1.5" fill="#1a7f37" fill-opacity="0.95" style="animation:build 12s linear 0.23s infinite both"/>
+<rect x="82.0" y="74.0" width="11.0" height="11.0" rx="1.5" fill="#1a7f37" fill-opacity="0.95" style="animation:build 12s linear 0.24s infinite both"/>
+<rect x="96.0" y="74.0" width="11.0" height="11.0" rx="1.5" fill="#1a7f37" fill-opacity="0.95" style="animation:build 12s linear 0.24s infinite both"/>
+<rect x="110.0" y="74.0" width="11.0" height="11.0" rx="1.5" fill="#1a7f37" fill-opacity="0.95" style="animation:build 12s linear 0.25s infinite both"/>
+<rect x="124.0" y="74.0" width="11.0" height="11.0" rx="1.5" fill="#1a7f37" fill-opacity="0.95" style="animation:build 12s linear 0.26s infinite both"/>
+<rect x="138.0" y="74.0" width="11.0" height="11.0" rx="1.5" fill="#1a7f37" fill-opacity="0.95" style="animation:build 12s linear 0.26s infinite both"/>
+<rect x="152.0" y="74.0" width="11.0" height="11.0" rx="1.5" fill="#1a7f37" fill-opacity="0.95" style="animation:build 12s linear 0.27s infinite both"/>
+<rect x="166.0" y="74.0" width="11.0" height="11.0" rx="1.5" fill="#1a7f37" fill-opacity="0.95" style="animation:build 12s linear 0.27s infinite both"/>
+<rect x="40.0" y="88.0" width="11.0" height="11.0" rx="1.5" fill="#1a7f37" fill-opacity="0.95" style="animation:build 12s linear 0.28s infinite both"/>
+<rect x="54.0" y="88.0" width="11.0" height="11.0" rx="1.5" fill="#1a7f37" fill-opacity="0.95" style="animation:build 12s linear 0.29s infinite both"/>
+<rect x="68.0" y="88.0" width="11.0" height="11.0" rx="1.5" fill="#1a7f37" fill-opacity="0.95" style="animation:build 12s linear 0.29s infinite both"/>
+<rect x="82.0" y="88.0" width="11.0" height="11.0" rx="1.5" fill="#1a7f37" fill-opacity="0.95" style="animation:build 12s linear 0.30s infinite both"/>
+<rect x="96.0" y="88.0" width="11.0" height="11.0" rx="1.5" fill="#1a7f37" fill-opacity="0.95" style="animation:build 12s linear 0.30s infinite both"/>
+<rect x="110.0" y="88.0" width="11.0" height="11.0" rx="1.5" fill="#1a7f37" fill-opacity="0.95" style="animation:build 12s linear 0.31s infinite both"/>
+<rect x="124.0" y="88.0" width="11.0" height="11.0" rx="1.5" fill="#1a7f37" fill-opacity="0.95" style="animation:build 12s linear 0.32s infinite both"/>
+<rect x="138.0" y="88.0" width="11.0" height="11.0" rx="1.5" fill="#1a7f37" fill-opacity="0.95" style="animation:build 12s linear 0.32s infinite both"/>
+<rect x="152.0" y="88.0" width="11.0" height="11.0" rx="1.5" fill="#1a7f37" fill-opacity="0.95" style="animation:build 12s linear 0.33s infinite both"/>
+<rect x="166.0" y="88.0" width="11.0" height="11.0" rx="1.5" fill="#1a7f37" fill-opacity="0.95" style="animation:build 12s linear 0.33s infinite both"/>
+<rect x="40.0" y="102.0" width="11.0" height="11.0" rx="1.5" fill="#1a7f37" fill-opacity="0.95" style="animation:build 12s linear 0.34s infinite both"/>
+<rect x="54.0" y="102.0" width="11.0" height="11.0" rx="1.5" fill="#1a7f37" fill-opacity="0.95" style="animation:build 12s linear 0.35s infinite both"/>
+<rect x="68.0" y="102.0" width="11.0" height="11.0" rx="1.5" fill="#1a7f37" fill-opacity="0.95" style="animation:build 12s linear 0.35s infinite both"/>
+<rect x="82.0" y="102.0" width="11.0" height="11.0" rx="1.5" fill="#1a7f37" fill-opacity="0.95" style="animation:build 12s linear 0.36s infinite both"/>
+<rect x="96.0" y="102.0" width="11.0" height="11.0" rx="1.5" fill="#1a7f37" fill-opacity="0.95" style="animation:build 12s linear 0.36s infinite both"/>
+<rect x="110.0" y="102.0" width="11.0" height="11.0" rx="1.5" fill="#1a7f37" fill-opacity="0.95" style="animation:build 12s linear 0.37s infinite both"/>
+<rect x="124.0" y="102.0" width="11.0" height="11.0" rx="1.5" fill="#1a7f37" fill-opacity="0.95" style="animation:build 12s linear 0.38s infinite both"/>
+<rect x="138.0" y="102.0" width="11.0" height="11.0" rx="1.5" fill="#1a7f37" fill-opacity="0.95" style="animation:build 12s linear 0.38s infinite both"/>
+<rect x="152.0" y="102.0" width="11.0" height="11.0" rx="1.5" fill="#1a7f37" fill-opacity="0.95" style="animation:build 12s linear 0.39s infinite both"/>
+<rect x="166.0" y="102.0" width="11.0" height="11.0" rx="1.5" fill="#1a7f37" fill-opacity="0.95" style="animation:build 12s linear 0.39s infinite both"/>
+<rect x="40.0" y="116.0" width="11.0" height="11.0" rx="1.5" fill="#1a7f37" fill-opacity="0.95" style="animation:build 12s linear 0.40s infinite both"/>
+<rect x="54.0" y="116.0" width="11.0" height="11.0" rx="1.5" fill="#1a7f37" fill-opacity="0.95" style="animation:build 12s linear 0.41s infinite both"/>
+<rect x="68.0" y="116.0" width="11.0" height="11.0" rx="1.5" fill="#1a7f37" fill-opacity="0.95" style="animation:build 12s linear 0.41s infinite both"/>
+<rect x="82.0" y="116.0" width="11.0" height="11.0" rx="1.5" fill="#1a7f37" fill-opacity="0.95" style="animation:build 12s linear 0.42s infinite both"/>
+<rect x="96.0" y="116.0" width="11.0" height="11.0" rx="1.5" fill="#1a7f37" fill-opacity="0.95" style="animation:build 12s linear 0.42s infinite both"/>
+<rect x="110.0" y="116.0" width="11.0" height="11.0" rx="1.5" fill="#1a7f37" fill-opacity="0.95" style="animation:build 12s linear 0.43s infinite both"/>
+<rect x="124.0" y="116.0" width="11.0" height="11.0" rx="1.5" fill="#1a7f37" fill-opacity="0.95" style="animation:build 12s linear 0.44s infinite both"/>
+<rect x="138.0" y="116.0" width="11.0" height="11.0" rx="1.5" fill="#1a7f37" fill-opacity="0.95" style="animation:build 12s linear 0.44s infinite both"/>
+<rect x="152.0" y="116.0" width="11.0" height="11.0" rx="1.5" fill="#1a7f37" fill-opacity="0.95" style="animation:build 12s linear 0.45s infinite both"/>
+<rect x="166.0" y="116.0" width="11.0" height="11.0" rx="1.5" fill="#1a7f37" fill-opacity="0.95" style="animation:build 12s linear 0.45s infinite both"/>
+<rect x="40.0" y="130.0" width="11.0" height="11.0" rx="1.5" fill="#1a7f37" fill-opacity="0.95" style="animation:build 12s linear 0.46s infinite both"/>
+<rect x="54.0" y="130.0" width="11.0" height="11.0" rx="1.5" fill="#1a7f37" fill-opacity="0.95" style="animation:build 12s linear 0.47s infinite both"/>
+<rect x="68.0" y="130.0" width="11.0" height="11.0" rx="1.5" fill="#1a7f37" fill-opacity="0.95" style="animation:build 12s linear 0.47s infinite both"/>
+<rect x="82.0" y="130.0" width="11.0" height="11.0" rx="1.5" fill="#1a7f37" fill-opacity="0.95" style="animation:build 12s linear 0.48s infinite both"/>
+<rect x="96.0" y="130.0" width="11.0" height="11.0" rx="1.5" fill="#1a7f37" fill-opacity="0.95" style="animation:build 12s linear 0.48s infinite both"/>
+<rect x="110.0" y="130.0" width="11.0" height="11.0" rx="1.5" fill="#1a7f37" fill-opacity="0.95" style="animation:build 12s linear 0.49s infinite both"/>
+<rect x="124.0" y="130.0" width="11.0" height="11.0" rx="1.5" fill="#1a7f37" fill-opacity="0.95" style="animation:build 12s linear 0.50s infinite both"/>
+<rect x="138.0" y="130.0" width="11.0" height="11.0" rx="1.5" fill="#1a7f37" fill-opacity="0.95" style="animation:build 12s linear 0.50s infinite both"/>
+<rect x="152.0" y="130.0" width="11.0" height="11.0" rx="1.5" fill="#1a7f37" fill-opacity="0.95" style="animation:build 12s linear 0.51s infinite both"/>
+<rect x="166.0" y="130.0" width="11.0" height="11.0" rx="1.5" fill="#1a7f37" fill-opacity="0.95" style="animation:build 12s linear 0.51s infinite both"/>
+<rect x="40.0" y="144.0" width="11.0" height="11.0" rx="1.5" fill="#1a7f37" fill-opacity="0.95" style="animation:build 12s linear 0.52s infinite both"/>
+<rect x="54.0" y="144.0" width="11.0" height="11.0" rx="1.5" fill="#1a7f37" fill-opacity="0.95" style="animation:build 12s linear 0.53s infinite both"/>
+<rect x="68.0" y="144.0" width="11.0" height="11.0" rx="1.5" fill="#1a7f37" fill-opacity="0.95" style="animation:build 12s linear 0.53s infinite both"/>
+<rect x="82.0" y="144.0" width="11.0" height="11.0" rx="1.5" fill="#1a7f37" fill-opacity="0.95" style="animation:build 12s linear 0.54s infinite both"/>
+<rect x="96.0" y="144.0" width="11.0" height="11.0" rx="1.5" fill="#1a7f37" fill-opacity="0.95" style="animation:build 12s linear 0.54s infinite both"/>
+<rect x="110.0" y="144.0" width="11.0" height="11.0" rx="1.5" fill="#1a7f37" fill-opacity="0.95" style="animation:build 12s linear 0.55s infinite both"/>
+<rect x="124.0" y="144.0" width="11.0" height="11.0" rx="1.5" fill="#1a7f37" fill-opacity="0.95" style="animation:build 12s linear 0.56s infinite both"/>
+<rect x="138.0" y="144.0" width="11.0" height="11.0" rx="1.5" fill="#1a7f37" fill-opacity="0.95" style="animation:build 12s linear 0.56s infinite both"/>
+<rect x="152.0" y="144.0" width="11.0" height="11.0" rx="1.5" fill="#1a7f37" fill-opacity="0.95" style="animation:build 12s linear 0.57s infinite both"/>
+<rect x="166.0" y="144.0" width="11.0" height="11.0" rx="1.5" fill="#1a7f37" fill-opacity="0.95" style="animation:build 12s linear 0.57s infinite both"/>
+<rect x="40.0" y="158.0" width="11.0" height="11.0" rx="1.5" fill="#1a7f37" fill-opacity="0.95" style="animation:build 12s linear 0.58s infinite both"/>
+<rect x="54.0" y="158.0" width="11.0" height="11.0" rx="1.5" fill="#1a7f37" fill-opacity="0.95" style="animation:build 12s linear 0.59s infinite both"/>
+<rect x="68.0" y="158.0" width="11.0" height="11.0" rx="1.5" fill="#0965d9" fill-opacity="0.55" style="animation:build 12s linear 0.59s infinite both"/>
+<rect x="82.0" y="158.0" width="11.0" height="11.0" rx="1.5" fill="#0965d9" fill-opacity="0.55" style="animation:build 12s linear 0.60s infinite both"/>
+<rect x="96.0" y="158.0" width="11.0" height="11.0" rx="1.5" fill="#0965d9" fill-opacity="0.55" style="animation:build 12s linear 0.60s infinite both"/>
+<rect x="110.0" y="158.0" width="11.0" height="11.0" rx="1.5" fill="#0965d9" fill-opacity="0.55" style="animation:build 12s linear 0.61s infinite both"/>
+<rect x="124.0" y="158.0" width="11.0" height="11.0" rx="1.5" fill="#0965d9" fill-opacity="0.55" style="animation:build 12s linear 0.62s infinite both"/>
+<rect x="138.0" y="158.0" width="11.0" height="11.0" rx="1.5" fill="#0965d9" fill-opacity="0.55" style="animation:build 12s linear 0.62s infinite both"/>
+<rect x="152.0" y="158.0" width="11.0" height="11.0" rx="1.5" fill="#0965d9" fill-opacity="0.55" style="animation:build 12s linear 0.63s infinite both"/>
+<rect x="166.0" y="158.0" width="11.0" height="11.0" rx="1.5" fill="#0965d9" fill-opacity="0.55" style="animation:build 12s linear 0.63s infinite both"/>
+<rect x="40.0" y="172.0" width="11.0" height="11.0" rx="1.5" fill="#0965d9" fill-opacity="0.55" style="animation:build 12s linear 0.64s infinite both"/>
+<rect x="54.0" y="172.0" width="11.0" height="11.0" rx="1.5" fill="#0965d9" fill-opacity="0.55" style="animation:build 12s linear 0.65s infinite both"/>
+<rect x="68.0" y="172.0" width="11.0" height="11.0" rx="1.5" fill="#0965d9" fill-opacity="0.55" style="animation:build 12s linear 0.65s infinite both"/>
+<rect x="82.0" y="172.0" width="11.0" height="11.0" rx="1.5" fill="#0965d9" fill-opacity="0.55" style="animation:build 12s linear 0.66s infinite both"/>
+<rect x="96.0" y="172.0" width="11.0" height="11.0" rx="1.5" fill="#0965d9" fill-opacity="0.55" style="animation:build 12s linear 0.66s infinite both"/>
+<rect x="110.0" y="172.0" width="11.0" height="11.0" rx="1.5" fill="#0965d9" fill-opacity="0.55" style="animation:build 12s linear 0.67s infinite both"/>
+<rect x="124.0" y="172.0" width="11.0" height="11.0" rx="1.5" fill="#0965d9" fill-opacity="0.55" style="animation:build 12s linear 0.68s infinite both"/>
+<rect x="138.0" y="172.0" width="11.0" height="11.0" rx="1.5" fill="#0965d9" fill-opacity="0.55" style="animation:build 12s linear 0.68s infinite both"/>
+<rect x="152.0" y="172.0" width="11.0" height="11.0" rx="1.5" fill="#0965d9" fill-opacity="0.55" style="animation:build 12s linear 0.69s infinite both"/>
+<rect x="166.0" y="172.0" width="11.0" height="11.0" rx="1.5" fill="#0965d9" fill-opacity="0.55" style="animation:build 12s linear 0.69s infinite both"/>
+<rect x="224.0" y="53.0" width="9.0" height="9.0" rx="1.5" fill="#1a7f37" fill-opacity="0.95" style="animation:build 12s linear 0.50s infinite both"/>
+<text x="242" y="62" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" font-weight="400" fill="#1f2328" text-anchor="start" style="animation:type 12s linear 0.55s infinite both">Jupyter Notebook</text>
+<text x="840" y="62" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" font-weight="400" fill="#59636e" text-anchor="end" style="animation:type 12s linear 0.60s infinite both">82%</text>
+<rect x="224.0" y="79.0" width="9.0" height="9.0" rx="1.5" fill="#0965d9" fill-opacity="0.55" style="animation:build 12s linear 0.55s infinite both"/>
+<text x="242" y="88" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" font-weight="400" fill="#1f2328" text-anchor="start" style="animation:type 12s linear 0.60s infinite both">TypeScript</text>
+<text x="840" y="88" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" font-weight="400" fill="#59636e" text-anchor="end" style="animation:type 12s linear 0.65s infinite both">9%</text>
+<rect x="224.0" y="105.0" width="9.0" height="9.0" rx="1.5" fill="#0965d9" fill-opacity="0.55" style="animation:build 12s linear 0.60s infinite both"/>
+<text x="242" y="114" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" font-weight="400" fill="#1f2328" text-anchor="start" style="animation:type 12s linear 0.65s infinite both">PHP</text>
+<text x="840" y="114" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" font-weight="400" fill="#59636e" text-anchor="end" style="animation:type 12s linear 0.70s infinite both">3%</text>
+<rect x="224.0" y="131.0" width="9.0" height="9.0" rx="1.5" fill="#0965d9" fill-opacity="0.55" style="animation:build 12s linear 0.65s infinite both"/>
+<text x="242" y="140" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" font-weight="400" fill="#1f2328" text-anchor="start" style="animation:type 12s linear 0.70s infinite both">CSS</text>
+<text x="840" y="140" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" font-weight="400" fill="#59636e" text-anchor="end" style="animation:type 12s linear 0.75s infinite both">2%</text>
+<rect x="224.0" y="157.0" width="9.0" height="9.0" rx="1.5" fill="#0965d9" fill-opacity="0.55" style="animation:build 12s linear 0.70s infinite both"/>
+<text x="242" y="166" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" font-weight="400" fill="#1f2328" text-anchor="start" style="animation:type 12s linear 0.75s infinite both">HTML</text>
+<text x="840" y="166" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" font-weight="400" fill="#59636e" text-anchor="end" style="animation:type 12s linear 0.80s infinite both">2%</text>
+<rect x="224.0" y="183.0" width="9.0" height="9.0" rx="1.5" fill="#0965d9" fill-opacity="0.55" style="animation:build 12s linear 0.75s infinite both"/>
+<text x="242" y="192" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" font-weight="400" fill="#1f2328" text-anchor="start" style="animation:type 12s linear 0.80s infinite both">Python</text>
+<text x="840" y="192" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" font-weight="400" fill="#59636e" text-anchor="end" style="animation:type 12s linear 0.85s infinite both">1%</text>
+<text x="40" y="216" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="400" fill="#59636e" text-anchor="start" style="animation:type 12s linear 0.80s infinite both">share of bytes across his public repos</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="330" viewBox="0 0 880 330" role="img" aria-label="about">
+<style>
+  @keyframes build { 0%{opacity:0;transform:scale(.15)} 5%{opacity:1;transform:scale(1)} 88%{opacity:1;transform:scale(1)} 100%{opacity:0;transform:scale(.15)} }
+  @keyframes type { 0%{opacity:0;transform:translateX(-5px)} 7%{opacity:1;transform:translateX(0)} 88%{opacity:1;transform:translateX(0)} 100%{opacity:0;transform:translateX(-5px)} }
+  @keyframes grow { 0%{transform:scaleY(0)} 8%{transform:scaleY(1)} 88%{transform:scaleY(1)} 100%{transform:scaleY(0)} }
+  @keyframes draw { 0%{stroke-dashoffset:var(--len)} 10%{stroke-dashoffset:0} 88%{stroke-dashoffset:0} 100%{stroke-dashoffset:var(--len)} }
+  @keyframes noise { 0%{opacity:.45} 26%{opacity:.45} 34%{opacity:0} 100%{opacity:0} }
+  @keyframes wash { 0%{opacity:.06} 10%{opacity:.10} 88%{opacity:.10} 100%{opacity:.06} }
+  text, rect { transform-box: fill-box; transform-origin: center; }
+  
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<rect x="0" y="0" width="880" height="330" fill="#0d1117"/>
+<rect x="0.5" y="5.5" width="879" height="319" rx="12" fill="#161b22" stroke="#21262d"/>
+<text x="44" y="56" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="400" fill="#8b949e" text-anchor="start" style="animation:type 12s linear 0.10s infinite both">$ git log --author="Mahmoud" --oneline</text>
+<circle cx="49" cy="81" r="3.2" fill="#39d353" fill-opacity="0.9" style="animation:build 12s linear 0.45s infinite both"/>
+<text x="68" y="86" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14.5" font-weight="400" fill="#e6edf3" text-anchor="start" style="animation:type 12s linear 0.45s infinite both">data scientist in Cairo. aviation information systems first, then machine learning.</text>
+<circle cx="49" cy="115" r="3.2" fill="#39d353" fill-opacity="0.9" style="animation:build 12s linear 0.73s infinite both"/>
+<text x="68" y="120" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14.5" font-weight="400" fill="#e6edf3" text-anchor="start" style="animation:type 12s linear 0.73s infinite both">BSc Aviation Information Systems, Zagazig National University, 3.70 / 4.00, 2026.</text>
+<circle cx="49" cy="149" r="3.2" fill="#39d353" fill-opacity="0.9" style="animation:build 12s linear 1.01s infinite both"/>
+<text x="68" y="154" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14.5" font-weight="400" fill="#e6edf3" text-anchor="start" style="animation:type 12s linear 1.01s infinite both">graduation project: the delay models inside Travora.</text>
+<circle cx="49" cy="183" r="3.2" fill="#39d353" fill-opacity="0.9" style="animation:build 12s linear 1.29s infinite both"/>
+<text x="68" y="188" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14.5" font-weight="400" fill="#e6edf3" text-anchor="start" style="animation:type 12s linear 1.29s infinite both">SQL Server warehouse and a Power BI report on US domestic flight delays.</text>
+<circle cx="49" cy="217" r="3.2" fill="#39d353" fill-opacity="0.9" style="animation:build 12s linear 1.57s infinite both"/>
+<text x="68" y="222" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14.5" font-weight="400" fill="#e6edf3" text-anchor="start" style="animation:type 12s linear 1.57s infinite both">AI trainee at Instant Software Solutions: dashboards, scrapers, ETL.</text>
+<circle cx="49" cy="251" r="3.2" fill="#39d353" fill-opacity="0.9" style="animation:build 12s linear 1.85s infinite both"/>
+<text x="68" y="256" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14.5" font-weight="400" fill="#e6edf3" text-anchor="start" style="animation:type 12s linear 1.85s infinite both">open to junior data scientist, analyst and BI roles.</text>
+<line x1="49" y1="81" x2="49" y2="263" stroke="#39d353" stroke-opacity="0.45" stroke-width="1.5" stroke-dasharray="182" style="--len:182;animation:draw 12s linear 0.2s infinite both"/>
+<text x="68" y="296" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" font-weight="400" fill="#39d353" text-anchor="start" style="animation:type 12s linear 2.13s infinite both">(main)</text>
+</svg>

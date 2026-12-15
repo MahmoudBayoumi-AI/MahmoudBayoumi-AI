@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="222" viewBox="0 0 880 222" role="img" aria-label="stack">
+<style>
+  @keyframes build { 0%{opacity:0;transform:scale(.15)} 5%{opacity:1;transform:scale(1)} 88%{opacity:1;transform:scale(1)} 100%{opacity:0;transform:scale(.15)} }
+  @keyframes type { 0%{opacity:0;transform:translateX(-5px)} 7%{opacity:1;transform:translateX(0)} 88%{opacity:1;transform:translateX(0)} 100%{opacity:0;transform:translateX(-5px)} }
+  @keyframes grow { 0%{transform:scaleY(0)} 8%{transform:scaleY(1)} 88%{transform:scaleY(1)} 100%{transform:scaleY(0)} }
+  @keyframes draw { 0%{stroke-dashoffset:var(--len)} 10%{stroke-dashoffset:0} 88%{stroke-dashoffset:0} 100%{stroke-dashoffset:var(--len)} }
+  @keyframes noise { 0%{opacity:.45} 26%{opacity:.45} 34%{opacity:0} 100%{opacity:0} }
+  @keyframes wash { 0%{opacity:.06} 10%{opacity:.10} 88%{opacity:.10} 100%{opacity:.06} }
+  text, rect { transform-box: fill-box; transform-origin: center; }
+  
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<rect x="0" y="0" width="880" height="222" fill="#ffffff"/>
+<rect x="0.5" y="5.5" width="879" height="211" rx="12" fill="#f6f8fa" stroke="#d8dee4"/>
+<text x="36" y="42" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="400" fill="#59636e" text-anchor="start" style="animation:type 11s linear 0.05s infinite both">stack</text>
+<text x="36" y="88" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="400" fill="#d0d7de" text-anchor="start" style="animation:type 11s linear 0.10s infinite both">data</text>
+<rect x="140" y="70" width="67.6" height="26" rx="6" fill="#1a7f37" fill-opacity="0.10" stroke="#1a7f37" stroke-opacity="0.35" style="animation:wash 11s linear 0.20s infinite both"/>
+<text x="151" y="88" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="400" fill="#1f2328" text-anchor="start" style="animation:type 11s linear 0.24s infinite both">Python</text>
+<rect x="217.6" y="70" width="67.6" height="26" rx="6" fill="#1a7f37" fill-opacity="0.10" stroke="#1a7f37" stroke-opacity="0.35" style="animation:wash 11s linear 0.25s infinite both"/>
+<text x="228.6" y="88" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="400" fill="#1f2328" text-anchor="start" style="animation:type 11s linear 0.29s infinite both">pandas</text>
+<rect x="295.2" y="70" width="98.0" height="26" rx="6" fill="#1a7f37" fill-opacity="0.10" stroke="#1a7f37" stroke-opacity="0.35" style="animation:wash 11s linear 0.30s infinite both"/>
+<text x="306.2" y="88" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="400" fill="#1f2328" text-anchor="start" style="animation:type 11s linear 0.34s infinite both">SQL Server</text>
+<rect x="403.2" y="70" width="60.0" height="26" rx="6" fill="#1a7f37" fill-opacity="0.10" stroke="#1a7f37" stroke-opacity="0.35" style="animation:wash 11s linear 0.35s infinite both"/>
+<text x="414.2" y="88" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="400" fill="#1f2328" text-anchor="start" style="animation:type 11s linear 0.39s infinite both">T-SQL</text>
+<rect x="473.2" y="70" width="82.8" height="26" rx="6" fill="#1a7f37" fill-opacity="0.10" stroke="#1a7f37" stroke-opacity="0.35" style="animation:wash 11s linear 0.40s infinite both"/>
+<text x="484.2" y="88" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="400" fill="#1f2328" text-anchor="start" style="animation:type 11s linear 0.44s infinite both">Selenium</text>
+<text x="36" y="132" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="400" fill="#d0d7de" text-anchor="start" style="animation:type 11s linear 0.10s infinite both">models</text>
+<rect x="140" y="114" width="113.2" height="26" rx="6" fill="#1a7f37" fill-opacity="0.10" stroke="#1a7f37" stroke-opacity="0.35" style="animation:wash 11s linear 0.45s infinite both"/>
+<text x="151" y="132" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="400" fill="#1f2328" text-anchor="start" style="animation:type 11s linear 0.49s infinite both">scikit-learn</text>
+<rect x="263.2" y="114" width="75.2" height="26" rx="6" fill="#1a7f37" fill-opacity="0.10" stroke="#1a7f37" stroke-opacity="0.35" style="animation:wash 11s linear 0.50s infinite both"/>
+<text x="274.2" y="132" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="400" fill="#1f2328" text-anchor="start" style="animation:type 11s linear 0.54s infinite both">XGBoost</text>
+<rect x="348.4" y="114" width="82.8" height="26" rx="6" fill="#1a7f37" fill-opacity="0.10" stroke="#1a7f37" stroke-opacity="0.35" style="animation:wash 11s linear 0.55s infinite both"/>
+<text x="359.4" y="132" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="400" fill="#1f2328" text-anchor="start" style="animation:type 11s linear 0.59s infinite both">CatBoost</text>
+<rect x="441.2" y="114" width="98.0" height="26" rx="6" fill="#1a7f37" fill-opacity="0.10" stroke="#1a7f37" stroke-opacity="0.35" style="animation:wash 11s linear 0.60s infinite both"/>
+<text x="452.2" y="132" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="400" fill="#1f2328" text-anchor="start" style="animation:type 11s linear 0.64s infinite both">TensorFlow</text>
+<rect x="549.2" y="114" width="52.4" height="26" rx="6" fill="#1a7f37" fill-opacity="0.10" stroke="#1a7f37" stroke-opacity="0.35" style="animation:wash 11s linear 0.65s infinite both"/>
+<text x="560.2" y="132" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="400" fill="#1f2328" text-anchor="start" style="animation:type 11s linear 0.69s infinite both">YOLO</text>
+<text x="36" y="176" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="400" fill="#d0d7de" text-anchor="start" style="animation:type 11s linear 0.10s infinite both">ship</text>
+<rect x="140" y="158" width="90.4" height="26" rx="6" fill="#1a7f37" fill-opacity="0.10" stroke="#1a7f37" stroke-opacity="0.35" style="animation:wash 11s linear 0.70s infinite both"/>
+<text x="151" y="176" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="400" fill="#1f2328" text-anchor="start" style="animation:type 11s linear 0.74s infinite both">Streamlit</text>
+<rect x="240.39999999999998" y="158" width="82.8" height="26" rx="6" fill="#1a7f37" fill-opacity="0.10" stroke="#1a7f37" stroke-opacity="0.35" style="animation:wash 11s linear 0.75s infinite both"/>
+<text x="251.39999999999998" y="176" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="400" fill="#1f2328" text-anchor="start" style="animation:type 11s linear 0.79s infinite both">Power BI</text>
+<rect x="333.2" y="158" width="44.8" height="26" rx="6" fill="#1a7f37" fill-opacity="0.10" stroke="#1a7f37" stroke-opacity="0.35" style="animation:wash 11s linear 0.80s infinite both"/>
+<text x="344.2" y="176" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="400" fill="#1f2328" text-anchor="start" style="animation:type 11s linear 0.84s infinite both">DAX</text>
+<rect x="388" y="158" width="67.6" height="26" rx="6" fill="#1a7f37" fill-opacity="0.10" stroke="#1a7f37" stroke-opacity="0.35" style="animation:wash 11s linear 0.85s infinite both"/>
+<text x="399" y="176" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="400" fill="#1f2328" text-anchor="start" style="animation:type 11s linear 0.89s infinite both">MLflow</text>
+<rect x="465.6" y="158" width="67.6" height="26" rx="6" fill="#1a7f37" fill-opacity="0.10" stroke="#1a7f37" stroke-opacity="0.35" style="animation:wash 11s linear 0.90s infinite both"/>
+<text x="476.6" y="176" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="400" fill="#1f2328" text-anchor="start" style="animation:type 11s linear 0.94s infinite both">Plotly</text>
+</svg>

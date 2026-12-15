@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="100" viewBox="0 0 880 100" role="img" aria-label="footer">
+<style>
+  @keyframes build { 0%{opacity:0;transform:scale(.15)} 5%{opacity:1;transform:scale(1)} 88%{opacity:1;transform:scale(1)} 100%{opacity:0;transform:scale(.15)} }
+  @keyframes type { 0%{opacity:0;transform:translateX(-5px)} 7%{opacity:1;transform:translateX(0)} 88%{opacity:1;transform:translateX(0)} 100%{opacity:0;transform:translateX(-5px)} }
+  @keyframes grow { 0%{transform:scaleY(0)} 8%{transform:scaleY(1)} 88%{transform:scaleY(1)} 100%{transform:scaleY(0)} }
+  @keyframes draw { 0%{stroke-dashoffset:var(--len)} 10%{stroke-dashoffset:0} 88%{stroke-dashoffset:0} 100%{stroke-dashoffset:var(--len)} }
+  @keyframes noise { 0%{opacity:.45} 26%{opacity:.45} 34%{opacity:0} 100%{opacity:0} }
+  @keyframes wash { 0%{opacity:.06} 10%{opacity:.10} 88%{opacity:.10} 100%{opacity:.06} }
+  text, rect { transform-box: fill-box; transform-origin: center; }
+  
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<rect x="0" y="0" width="880" height="100" fill="#0d1117"/>
+<rect x="0.5" y="5.5" width="879" height="89" rx="12" fill="#161b22" stroke="#21262d"/>
+<text x="36" y="58" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="400" fill="#e6edf3" text-anchor="start" style="animation:type 10s linear 0.10s infinite both">$ git push origin main</text>
+<rect x="246.8" y="46.0" width="8.0" height="8.0" rx="1.5" fill="#39d353" fill-opacity="0.9" style="animation:build 10s linear 0.30s infinite both"/>
+<rect x="257.8" y="46.0" width="8.0" height="8.0" rx="1.5" fill="#39d353" fill-opacity="0.9" style="animation:build 10s linear 0.33s infinite both"/>
+<rect x="268.8" y="46.0" width="8.0" height="8.0" rx="1.5" fill="#39d353" fill-opacity="0.9" style="animation:build 10s linear 0.37s infinite both"/>
+<rect x="279.8" y="46.0" width="8.0" height="8.0" rx="1.5" fill="#39d353" fill-opacity="0.9" style="animation:build 10s linear 0.41s infinite both"/>
+<rect x="290.8" y="46.0" width="8.0" height="8.0" rx="1.5" fill="#39d353" fill-opacity="0.9" style="animation:build 10s linear 0.44s infinite both"/>
+<rect x="301.8" y="46.0" width="8.0" height="8.0" rx="1.5" fill="#39d353" fill-opacity="0.9" style="animation:build 10s linear 0.47s infinite both"/>
+<rect x="312.8" y="46.0" width="8.0" height="8.0" rx="1.5" fill="#39d353" fill-opacity="0.9" style="animation:build 10s linear 0.51s infinite both"/>
+<rect x="323.8" y="46.0" width="8.0" height="8.0" rx="1.5" fill="#39d353" fill-opacity="0.9" style="animation:build 10s linear 0.55s infinite both"/>
+<rect x="334.8" y="46.0" width="8.0" height="8.0" rx="1.5" fill="#39d353" fill-opacity="0.9" style="animation:build 10s linear 0.58s infinite both"/>
+<rect x="345.8" y="46.0" width="8.0" height="8.0" rx="1.5" fill="#39d353" fill-opacity="0.9" style="animation:build 10s linear 0.61s infinite both"/>
+<rect x="356.8" y="46.0" width="8.0" height="8.0" rx="1.5" fill="#39d353" fill-opacity="0.9" style="animation:build 10s linear 0.65s infinite both"/>
+<rect x="367.8" y="46.0" width="8.0" height="8.0" rx="1.5" fill="#39d353" fill-opacity="0.9" style="animation:build 10s linear 0.69s infinite both"/>
+<rect x="378.8" y="46.0" width="8.0" height="8.0" rx="1.5" fill="#39d353" fill-opacity="0.9" style="animation:build 10s linear 0.72s infinite both"/>
+<rect x="389.8" y="46.0" width="8.0" height="8.0" rx="1.5" fill="#39d353" fill-opacity="0.9" style="animation:build 10s linear 0.76s infinite both"/>
+<rect x="400.8" y="46.0" width="8.0" height="8.0" rx="1.5" fill="#39d353" fill-opacity="0.9" style="animation:build 10s linear 0.79s infinite both"/>
+<rect x="411.8" y="46.0" width="8.0" height="8.0" rx="1.5" fill="#39d353" fill-opacity="0.9" style="animation:build 10s linear 0.82s infinite both"/>
+<rect x="422.8" y="46.0" width="8.0" height="8.0" rx="1.5" fill="#39d353" fill-opacity="0.9" style="animation:build 10s linear 0.86s infinite both"/>
+<rect x="433.8" y="46.0" width="8.0" height="8.0" rx="1.5" fill="#39d353" fill-opacity="0.9" style="animation:build 10s linear 0.90s infinite both"/>
+<rect x="444.8" y="46.0" width="8.0" height="8.0" rx="1.5" fill="#39d353" fill-opacity="0.9" style="animation:build 10s linear 0.93s infinite both"/>
+<rect x="455.8" y="46.0" width="8.0" height="8.0" rx="1.5" fill="#39d353" fill-opacity="0.9" style="animation:build 10s linear 0.97s infinite both"/>
+<rect x="466.8" y="46.0" width="8.0" height="8.0" rx="1.5" fill="#39d353" fill-opacity="0.9" style="animation:build 10s linear 1.00s infinite both"/>
+<rect x="477.8" y="46.0" width="8.0" height="8.0" rx="1.5" fill="#39d353" fill-opacity="0.9" style="animation:build 10s linear 1.04s infinite both"/>
+<rect x="488.8" y="46.0" width="8.0" height="8.0" rx="1.5" fill="#39d353" fill-opacity="0.9" style="animation:build 10s linear 1.07s infinite both"/>
+<rect x="499.8" y="46.0" width="8.0" height="8.0" rx="1.5" fill="#39d353" fill-opacity="0.9" style="animation:build 10s linear 1.10s infinite both"/>
+<rect x="510.8" y="46.0" width="8.0" height="8.0" rx="1.5" fill="#39d353" fill-opacity="0.9" style="animation:build 10s linear 1.14s infinite both"/>
+<rect x="521.8" y="46.0" width="8.0" height="8.0" rx="1.5" fill="#39d353" fill-opacity="0.9" style="animation:build 10s linear 1.18s infinite both"/>
+<rect x="532.8" y="46.0" width="8.0" height="8.0" rx="1.5" fill="#39d353" fill-opacity="0.9" style="animation:build 10s linear 1.21s infinite both"/>
+<rect x="543.8" y="46.0" width="8.0" height="8.0" rx="1.5" fill="#39d353" fill-opacity="0.9" style="animation:build 10s linear 1.25s infinite both"/>
+<rect x="554.8" y="46.0" width="8.0" height="8.0" rx="1.5" fill="#39d353" fill-opacity="0.9" style="animation:build 10s linear 1.28s infinite both"/>
+<rect x="565.8" y="46.0" width="8.0" height="8.0" rx="1.5" fill="#39d353" fill-opacity="0.45" style="animation:build 10s linear 1.32s infinite both"/>
+<text x="844" y="58" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="400" fill="#8b949e" text-anchor="end" style="animation:type 10s linear 1.35s infinite both">Everything up-to-date</text>
+</svg>

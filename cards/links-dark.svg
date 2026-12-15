@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="114" viewBox="0 0 880 114" role="img" aria-label="links">
+<style>
+  @keyframes build { 0%{opacity:0;transform:scale(.15)} 5%{opacity:1;transform:scale(1)} 88%{opacity:1;transform:scale(1)} 100%{opacity:0;transform:scale(.15)} }
+  @keyframes type { 0%{opacity:0;transform:translateX(-5px)} 7%{opacity:1;transform:translateX(0)} 88%{opacity:1;transform:translateX(0)} 100%{opacity:0;transform:translateX(-5px)} }
+  @keyframes grow { 0%{transform:scaleY(0)} 8%{transform:scaleY(1)} 88%{transform:scaleY(1)} 100%{transform:scaleY(0)} }
+  @keyframes draw { 0%{stroke-dashoffset:var(--len)} 10%{stroke-dashoffset:0} 88%{stroke-dashoffset:0} 100%{stroke-dashoffset:var(--len)} }
+  @keyframes noise { 0%{opacity:.45} 26%{opacity:.45} 34%{opacity:0} 100%{opacity:0} }
+  @keyframes wash { 0%{opacity:.06} 10%{opacity:.10} 88%{opacity:.10} 100%{opacity:.06} }
+  text, rect { transform-box: fill-box; transform-origin: center; }
+  
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<rect x="0" y="0" width="880" height="114" fill="#0d1117"/>
+<rect x="0.5" y="5.5" width="879" height="103" rx="12" fill="#161b22" stroke="#21262d"/>
+<rect x="36.0" y="30" width="193.0" height="44" rx="8" fill="#39d353" fill-opacity="0.10" stroke="#39d353" stroke-opacity="0.4" style="animation:wash 9s linear 0.15s infinite both"/>
+<text x="132.5" y="58" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" font-weight="400" fill="#e6edf3" text-anchor="middle" style="animation:type 9s linear 0.30s infinite both">mahmoud-ai.is-a.dev</text>
+<rect x="241.0" y="30" width="193.0" height="44" rx="8" fill="#39d353" fill-opacity="0.10" stroke="#39d353" stroke-opacity="0.4" style="animation:wash 9s linear 0.23s infinite both"/>
+<text x="337.5" y="58" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" font-weight="400" fill="#e6edf3" text-anchor="middle" style="animation:type 9s linear 0.38s infinite both">github</text>
+<rect x="446.0" y="30" width="193.0" height="44" rx="8" fill="#39d353" fill-opacity="0.10" stroke="#39d353" stroke-opacity="0.4" style="animation:wash 9s linear 0.31s infinite both"/>
+<text x="542.5" y="58" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" font-weight="400" fill="#e6edf3" text-anchor="middle" style="animation:type 9s linear 0.46s infinite both">linkedin</text>
+<rect x="651.0" y="30" width="193.0" height="44" rx="8" fill="#39d353" fill-opacity="0.10" stroke="#39d353" stroke-opacity="0.4" style="animation:wash 9s linear 0.39s infinite both"/>
+<text x="747.5" y="58" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" font-weight="400" fill="#e6edf3" text-anchor="middle" style="animation:type 9s linear 0.54s infinite both">email</text>
+</svg>

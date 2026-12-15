@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-15T17:30:00Z",
+  "generated_at": "2026-12-15T18:29:51Z",
   "account": "MahmoudBayoumi-AI",
-  "commits": 346,
+  "commits": 353,
   "pull_requests": 3,
   "public_repos": 16,
-  "contributions": 185,
-  "active_days": 15,
+  "contributions": 193,
+  "active_days": 16,
   "longest_streak": 6,
-  "longest_streak_range": "23-28 Nov 2026",
+  "longest_streak_range": "23 Nov-28 Nov",
   "followers": 2,
   "stars": 0,
   "account_since": "Feb 2025",
   "languages": {
-    "Jupyter Notebook": 4463618,
-    "TypeScript": 479478,
-    "PHP": 151557,
+    "JavaScript": 61686,
     "CSS": 112698,
-    "JavaScript": 102337,
     "HTML": 89641,
+    "Jupyter Notebook": 4463618,
     "Python": 76729,
-    "TSQL": 2436,
-    "Shell": 72
+    "TypeScript": 479478,
+    "Shell": 72,
+    "PHP": 151557,
+    "TSQL": 2436
   }
 }
