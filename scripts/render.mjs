@@ -136,12 +136,19 @@ function header(theme) {
   const body = [];
 
   // portrait
+  // On the dark card the portrait gets its own light panel and the light theme's
+  // ink, so the face reads the way it does in light mode instead of glowing.
+  const portraitInk = theme === "dark" ? THEMES.light.accent : t.accent;
+  if (theme === "dark") {
+    const pw = 39 * pitch + (pitch - 0.7);
+    body.push(`<rect x="${32 - 6}" y="${43 - 6}" width="${(pw + 12).toFixed(1)}" height="${(pw + 12).toFixed(1)}" rx="10" fill="${THEMES.light.panel}"/>`);
+  }
   for (let y = 0; y < 40; y++) {
     for (let x = 0; x < 40; x++) {
       const v = grid[y][x];
       if (v <= 0.02) continue;
       const delay = 0.02 * (x + y) + (Math.abs(x - 20) + Math.abs(y - 20)) * 0.004;
-      body.push(square(32 + x * pitch, 43 + y * pitch, pitch - 0.7, t.accent, Math.max(0.05, Math.pow(v, 0.8)), delay, D, 1));
+      body.push(square(32 + x * pitch, 43 + y * pitch, pitch - 0.7, portraitInk, Math.max(0.05, Math.pow(v, 0.8)), delay, D, 1));
     }
   }
 
@@ -440,6 +447,9 @@ readme.push(picture("stats", "Commits, repositories, pull requests, contribution
 readme.push(picture("languages", "Languages by bytes"));
 readme.push(picture("links", "Links"));
 readme.push(picture("footer", config.footer.done));
-writeFileSync(join(ROOT, "README.md"), readme.join("\n\n") + "\n");
+// README.md is hand-written now: the profile README is edited by hand and this
+// script only owns the cards. Leaving it unwritten keeps the workflow from
+// replacing the hand-written README on every run.
+// writeFileSync(join(ROOT, "README.md"), readme.join("\n\n") + "\n");
 
 console.log(`rendered ${made.length} cards for ${config.name}`);
