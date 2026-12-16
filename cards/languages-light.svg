@@ -128,7 +128,7 @@
 <text x="242" y="166" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" font-weight="400" fill="#1f2328" text-anchor="start" style="animation:type 12s linear 0.75s infinite both">HTML</text>
 <text x="840" y="166" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" font-weight="400" fill="#59636e" text-anchor="end" style="animation:type 12s linear 0.80s infinite both">2%</text>
 <rect x="224.0" y="183.0" width="9.0" height="9.0" rx="1.5" fill="#0965d9" fill-opacity="0.55" style="animation:build 12s linear 0.75s infinite both"/>
-<text x="242" y="192" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" font-weight="400" fill="#1f2328" text-anchor="start" style="animation:type 12s linear 0.80s infinite both">Python</text>
+<text x="242" y="192" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" font-weight="400" fill="#1f2328" text-anchor="start" style="animation:type 12s linear 0.80s infinite both">JavaScript</text>
 <text x="840" y="192" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" font-weight="400" fill="#59636e" text-anchor="end" style="animation:type 12s linear 0.85s infinite both">1%</text>
 <text x="40" y="216" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="400" fill="#59636e" text-anchor="start" style="animation:type 12s linear 0.80s infinite both">share of bytes across his public repos</text>
 </svg>
